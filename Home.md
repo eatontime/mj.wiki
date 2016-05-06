@@ -3,5 +3,5 @@
 
 It's for test.
 
-`import pyssdb`
+`import pyssdb`  
 `print 'hi'`
